@@ -3,7 +3,7 @@ import { LoginScreen } from './components/LoginScreen';
 import { ClientPortal } from './components/ClientPortal';
 import { AdminPortal } from './components/AdminPortal';
 import { AuthSession, UserRole } from './types';
-
+//teste1
 function App() {
   const [session, setSession] = useState<AuthSession>({
     user: null,
