@@ -1,0 +1,5 @@
+{
+  "name": "Mecanica OS Desk",
+  "description": "A responsive customer portal for Mecânica OS Desk to view service history, recommendations, and schedule appointments, with an admin panel for management.",
+  "requestFramePermissions": []
+}
